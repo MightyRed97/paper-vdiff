@@ -1,0 +1,23 @@
+Citation
+Chou C.-L., Chen H.-T., Lee S.-Y. Pattern-based near-duplicate video retrieval and localization on
+web-scale videos. IEEE Transactions on Multimedia, 2015, 17(3): 382-395.
+
+DOI: https://doi.org/10.1109/TMM.2015.2391674
+Publisher page: https://ieeexplore.ieee.org/document/7008558
+
+Access
+Paywalled (IEEE Xplore); no open-access copy found. No PDF saved. Metadata verified with Crossref
+(volume 17, issue 3, pages 382-395, March 2015).
+
+Summary (from the OpenAlex abstract)
+The paper proposes a spatiotemporal pattern-based approach, in a hierarchical filter-and-refine framework,
+for near-duplicate video retrieval and localization on web-scale collections. Non-near-duplicate videos are
+first filtered out with a pattern-based index tree (PI-tree); an m-pattern-based dynamic programming (mPDP)
+algorithm then localizes the near-duplicate segments and re-ranks the retrieved videos, and a time-shift
+m-pattern similarity (TPS) reduces the effect of time-shift misalignment. Experiments on five datasets report
+better MAP and NDCR than earlier methods and good localization quality in terms of quality frames (QF) and
+mean F1.
+
+Quotable facts (abstract only; no page numbers available)
+- Evaluated on five datasets; metrics MAP, NDCR (retrieval) and QF, mean F1 (localization).
+- Components: PI-tree filtering, mPDP dynamic-programming localization, TPS time-shift similarity.

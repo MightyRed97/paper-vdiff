@@ -1,0 +1,11 @@
+Citation
+Jiang, Y.-G., Jiang, Y., Wang, J., 2014. VCDB: A large-scale database for partial copy detection in videos.
+In: Computer Vision – ECCV 2014, Lecture Notes in Computer Science, vol. 8692. Springer, Cham, pp. 357–371.
+
+DOI: https://doi.org/10.1007/978-3-319-10593-2_24
+
+Free copy
+https://web.archive.org/web/20160326/http://yugangjiang.info/publication/eccv14-VCDB.pdf
+
+Why the PDF is not in this repository
+Springer holds the copyright; the authors' copy states no licence that allows redistribution.

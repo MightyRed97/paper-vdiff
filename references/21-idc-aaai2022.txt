@@ -1,0 +1,13 @@
+Citation
+Yao, L., Wang, W., Jin, Q., 2022. Image difference captioning with pre-training and contrastive learning. In:
+Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-22), 36(3), pp. 3108–3116.
+
+DOI: https://doi.org/10.1609/aaai.v36i3.20218
+
+Free copy
+https://ojs.aaai.org/index.php/AAAI/article/view/20218
+https://arxiv.org/abs/2202.04298
+
+Why the PDF is not in this repository
+The saved arXiv copy (arXiv:2202.04298v1) carries AAAI's "All rights reserved" notice and arXiv's default
+licence.

@@ -1,0 +1,26 @@
+Citation
+Tan H.-K., Ngo C.-W., Hong R., Chua T.-S. Scalable detection of partial near-duplicate videos by
+visual-temporal consistency. In: Proceedings of the 17th ACM International Conference on Multimedia
+(MM '09), Beijing, China, October 2009. New York: ACM, 2009: 145-154.
+
+DOI: https://doi.org/10.1145/1631272.1631295
+Publisher page: https://dl.acm.org/doi/10.1145/1631272.1631295
+
+Access
+Paywalled at the ACM Digital Library (dl.acm.org refuses automated downloads). A green open-access copy is
+listed by OpenAlex in the Singapore Management University repository
+(https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7533&context=sis_research), but that site
+answered only with a bot-protection page, and the Internet Archive copy of it is the same page. No PDF saved.
+Metadata verified with Crossref (authors, title, proceedings, pages 145-154, 2009).
+
+Summary (from the OpenAlex abstract)
+The paper addresses scalable detection and localization of partial near-duplicate videos by jointly using
+visual similarity and temporal consistency. Temporal constraints are embedded as directed edges of a network,
+so that partial alignment becomes a network-flow problem with efficient solutions (the "temporal network").
+Pair-wise constraints from keypoint matching can be added to the network to iteratively refine the boundaries
+of the overlapping segments. It is evaluated on three tasks: linking partial segments of full-length movies to
+YouTube videos, fast web video search, and near-duplicate shot and copy detection.
+
+Quotable facts (abstract only; no page numbers available)
+- Partial alignment is converted into a network flow problem; three evaluation tasks (movie-to-YouTube
+  segment linking, web video search, near-duplicate shot/copy detection).

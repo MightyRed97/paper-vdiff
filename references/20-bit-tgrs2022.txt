@@ -1,0 +1,12 @@
+Citation
+Chen, H., Qi, Z., Shi, Z., 2022. Remote sensing image change detection with transformers. IEEE Transactions on
+Geoscience and Remote Sensing, 60, 1–14.
+
+DOI: https://doi.org/10.1109/TGRS.2021.3095166
+
+Free copy
+https://arxiv.org/abs/2103.00208
+
+Why the PDF is not in this repository
+The arXiv copy is under arXiv's default non-exclusive distribution licence, which lets only arXiv distribute
+it.

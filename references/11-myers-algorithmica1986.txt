@@ -1,0 +1,23 @@
+Citation
+Myers E.W. An O(ND) difference algorithm and its variations. Algorithmica, 1986, 1(1-4): 251-266.
+
+DOI: https://doi.org/10.1007/BF01840446
+Publisher page: https://link.springer.com/article/10.1007/BF01840446
+
+Access
+Paywalled (Springer); no author-hosted copy checked. No PDF saved. Metadata verified with Crossref
+(volume 1, issue "1-4", pages 251-266, November 1986; Crossref spells the title "AnO(ND) difference
+algorithm..." without the space). The Springer landing page meta gives issue 1; many citations give 1(2).
+OpenAlex has no abstract for this item; the summary below follows the abstract on the Springer page.
+
+Summary (from the Springer abstract)
+The paper shows that finding a longest common subsequence of two sequences A and B and finding a shortest
+edit script that turns A into B are equivalent to finding a longest/shortest path in an edit graph. On this
+basis it gives a simple greedy algorithm that runs in O(ND) time and space, where N is the sum of the lengths
+of A and B and D is the size of the minimum edit script, so it is fast when the sequences are similar.
+Variations include O(N + D^2) expected time under a basic stochastic model, a linear-space refinement, and an
+O(N log N + D^2) worst-case variant using suffix trees.
+
+Quotable facts (abstract; no page numbers available)
+- Time and space O(ND); expected time O(N + D^2); linear-space refinement O(N) space;
+  suffix-tree variant O(N log N + D^2) time.

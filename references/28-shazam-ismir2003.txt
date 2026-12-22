@@ -1,0 +1,13 @@
+Citation
+Wang, A., 2003. An industrial-strength audio search algorithm. In: Proceedings of the 4th International
+Conference on Music Information Retrieval (ISMIR 2003), Baltimore, MD, USA, 27-30 October 2003.
+
+DOI: https://doi.org/10.5281/zenodo.1416340
+
+Free copy
+https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+https://web.archive.org/web/20210106011604/https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+
+Why the PDF is not in this repository
+The PDF states no licence, and the ISMIR record on Zenodo (https://zenodo.org/records/1416340), whose file is
+currently broken, gives only "Other (Non-Commercial)".

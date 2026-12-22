@@ -1,0 +1,12 @@
+Citation
+Han, T., Xie, W., Zisserman, A., 2022. Temporal alignment networks for long-term video. In: Proceedings of the
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2022), New Orleans, LA, USA, pp.
+2896–2906.
+
+DOI: https://doi.org/10.1109/CVPR52688.2022.00292
+
+Free copy
+https://openaccess.thecvf.com/content/CVPR2022/html/Han_Temporal_Alignment_Networks_for_Long-Term_Video_CVPR_2022_paper.html
+
+Why the PDF is not in this repository
+The CVF open-access copy states no licence that allows redistribution; the final version is in IEEE Xplore.

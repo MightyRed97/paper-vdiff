@@ -1,0 +1,11 @@
+Citation
+Yi, J., Bai, Y., Tao, J., Ma, H., Tian, Z., Wang, C., Wang, T., Fu, R., 2021. Half-truth: A partially fake
+audio detection dataset. In: Proceedings of Interspeech 2021, Brno, Czechia (ISCA), pp. 1654–1658.
+
+DOI: https://doi.org/10.21437/Interspeech.2021-930
+
+Free copy
+https://www.isca-archive.org/interspeech_2021/yi21_interspeech.html
+
+Why the PDF is not in this repository
+The ISCA Archive copy carries "Copyright (c) 2021 ISCA" and grants no licence to redistribute it.

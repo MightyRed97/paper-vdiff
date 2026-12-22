@@ -1,0 +1,11 @@
+Citation
+Wang, Z., Bovik, A.C., Sheikh, H.R., Simoncelli, E.P., 2004. Image quality assessment: From error visibility
+to structural similarity. IEEE Transactions on Image Processing, 13(4), 600–612.
+
+DOI: https://doi.org/10.1109/TIP.2003.819861
+
+Free copy
+https://www.cns.nyu.edu/pub/eero/wang03-reprint.pdf
+
+Why the PDF is not in this repository
+IEEE holds the copyright (c) 2004; the authors' reprint grants no licence to redistribute it.

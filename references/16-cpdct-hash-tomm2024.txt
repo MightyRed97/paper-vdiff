@@ -1,0 +1,26 @@
+Citation
+Liang X., Liu W., Zhang X., Tang Z. Robust image hashing via CP decomposition and DCT for copy detection.
+ACM Transactions on Multimedia Computing, Communications, and Applications, 2024, 20(7): 1-22
+(Crossref gives pages 1-22 and no article number).
+
+DOI: https://doi.org/10.1145/3650112
+Publisher page: https://dl.acm.org/doi/10.1145/3650112
+
+Access
+Open access under CC BY 4.0 (licence from Crossref), but dl.acm.org refused the automated download
+(HTTP 403 bot check) and no Internet Archive copy exists, so no PDF is saved. Metadata verified with Crossref
+(volume 20, issue 7, pages 1-22, published online 25 April 2024, issue date July 2024). All authors: Key Lab
+of Education Blockchain and Intelligent Technology, Guangxi Normal University, Guilin, China.
+
+Summary (from the OpenAlex abstract)
+The paper proposes a robust image hashing algorithm for image copy detection built on the discrete cosine
+transform (DCT) and CP (CANDECOMP/PARAFAC) tensor decomposition. A third-order tensor is built from
+low-frequency DCT coefficients, which hold most of the image energy and are little disturbed by noise, which
+gives robustness; CP decomposition of that tensor yields factor matrices from which a short binary hash is
+derived, which preserves the tensor's topology and gives discrimination. Experiments report better
+classification and copy-detection performance than several baseline hashing algorithms, with shorter hashes
+and lower computation time than some of them.
+
+Quotable facts (abstract only; no page numbers available)
+- Hash built from low-frequency DCT coefficients arranged as a third-order tensor, then CP decomposition to a
+  short binary hash (no numerical results stated in the abstract).

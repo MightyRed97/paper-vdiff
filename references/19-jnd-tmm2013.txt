@@ -1,0 +1,21 @@
+Citation
+Wu J., Shi G., Lin W., Liu A., Qi F. Just noticeable difference estimation for images with free-energy
+principle. IEEE Transactions on Multimedia, 2013, 15(7): 1705-1710.
+
+DOI: https://doi.org/10.1109/TMM.2013.2268053
+Publisher page: https://ieeexplore.ieee.org/document/6531636
+
+Access
+Paywalled (IEEE Xplore); no open-access copy found. No PDF saved. Metadata verified with Crossref
+(volume 15, issue 7, pages 1705-1710, November 2013). Authors: Xidian University (Wu, Shi, Qi) and
+Nanyang Technological University (Lin, Liu).
+
+Summary (from the OpenAlex abstract)
+The paper introduces a just noticeable difference (JND) model for images based on the free-energy principle.
+It argues that pixel-based JND models consider mainly orderly factors and underestimate the JND threshold of
+disorderly regions, and models a "disorderly concealment effect" using an autoregressive model that imitates
+the active prediction of the human visual system. The resulting JND model outperforms earlier ones and, used
+in image compression, saves about 15% of the bit rate without loss of perceptual quality.
+
+Quotable facts (abstract only; no page numbers available)
+- About 15% of the bit rate can be saved in image compression without jeopardizing perceptual quality.

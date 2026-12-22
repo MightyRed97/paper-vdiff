@@ -1,0 +1,12 @@
+Citation
+Gao, Z., Li, Z., Wang, J., Luo, H., Shi, X., Chen, M., Li, Y., Zuo, L., Du, Z., Zhang, S., 2023. FunASR: A
+fundamental end-to-end speech recognition toolkit. In: Proceedings of Interspeech 2023, Dublin, Ireland
+(ISCA), pp. 1593–1597.
+
+DOI: https://doi.org/10.21437/Interspeech.2023-1428
+
+Free copy
+https://www.isca-archive.org/interspeech_2023/gao23g_interspeech.html
+
+Why the PDF is not in this repository
+The ISCA Archive copy states no licence that allows redistribution.

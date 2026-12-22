@@ -1,0 +1,13 @@
+Citation
+Bu, H., Du, J., Na, X., Wu, B., Zheng, H., 2017. AISHELL-1: An open-source Mandarin speech corpus and a speech
+recognition baseline. In: 2017 20th Conference of the Oriental Chapter of the International Coordinating
+Committee on Speech Databases and Speech I/O Systems and Assessment (O-COCOSDA), Seoul, Korea, pp. 1–5.
+
+DOI: https://doi.org/10.1109/ICSDA.2017.8384449
+
+Free copy
+https://arxiv.org/abs/1709.05522
+
+Why the PDF is not in this repository
+The arXiv copy is under arXiv's default non-exclusive distribution licence, which lets only arXiv distribute
+it.

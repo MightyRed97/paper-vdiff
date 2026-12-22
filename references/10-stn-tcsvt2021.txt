@@ -1,0 +1,24 @@
+Citation
+Yang Q., Yu D., Zhang Z., Yao Y., Chen L. Spatiotemporal trident networks: detection and localization of
+object removal tampering in video passive forensics. IEEE Transactions on Circuits and Systems for Video
+Technology, 2021, 31(10): 4131-4144.
+
+DOI: https://doi.org/10.1109/TCSVT.2020.3046240
+Publisher page: https://ieeexplore.ieee.org/document/9301329
+
+Access
+Paywalled (IEEE Xplore); no open-access copy found. No PDF saved. Metadata verified with Crossref
+(volume 31, issue 10, pages 4131-4144, October 2021; first published online December 2020).
+All authors: Hangzhou Dianzi University.
+
+Summary (from the OpenAlex abstract)
+The paper proposes a spatiotemporal trident network for passive forensics of object-removal video forgery,
+with three branches built on the spatial rich model (SRM) and 3D convolution (C3D). A temporal detector (3D CNN
+encoders with a BiLSTM decoder) finds the forged frames, and a spatial locator (C3D-ResNet12 encoders with
+region proposal networks) localizes the tampered regions within them; the losses are adapted from focal loss
+and GIoU loss.
+
+Quotable facts (abstract only; no page numbers available)
+- Temporal detection: frame classification accuracy above 99%.
+- Spatial localization: tampered regions located in more than 96% of forged frames; mean IoU with the real
+  tampered regions above 62%.
